@@ -20,8 +20,7 @@ Welcome to the Draconic_test wiki!
 <a name="introduction"></a>
 ## Overview ##
 
-![](https://github.com/jjgisby/Draconic_test/blob/main/1634834126307.jpg =250x250)
-
+![](https://github.com/jjgisby/Draconic_test/blob/main/1634834126307.jpg)
 <a name="contents"></a>
 ## Contents ##
 
