@@ -24,7 +24,7 @@ Welcome to the Draconic_test wiki!
 <a name="contents"></a>
 ## Contents ##
 
-The Redragon Draconic keyboard ships with the following products:
+The Redragon Draconic keyboard includes the following products:
 
 - One mechanical keyboard
 - One type-C to USB cable
