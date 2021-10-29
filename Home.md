@@ -45,7 +45,6 @@ Plug the type-C to USB cable into your device and turn the power switch to *On*.
 ### Bluetooth connection ###
 
 <a name="computer"></a>
-##### Connect keyboard to a computer #####
 
 1. Turn the keyboard power switch to *On*. 
 2. Select B1/B2/B3 from the Bluetooth channel switch on the side of the keyboard. When it is in pairing mode, the Bluetooth light will blink red. 
